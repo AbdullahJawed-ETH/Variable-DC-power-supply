@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HBL PSL 7</title>
+</head>
+<body style="color: white;" bgcolor="#002219">
+    <a href="PSL 7 Home page.html">
+    <img src="HBL PSL logo.png" width="150" height="65"></a> 
+    <a href="PSL 7 teams Page.html">Teams</a> 
+    <h2 align="center">Points Table</h2>
+    <table width="60%" border="1" cellspacing="5" cellpadding="5" align="center">
+        <tr>
+            <th>Teams</th>
+            <th>Matches</th>
+            <th>Won</th>
+            <th>Lost</th>
+            <th>Ties</th>
+            <th>NR</th>
+            <th>Points</th>
+            <th>NRR</th>
+        </tr>
+        <tr>
+            <td>Multan Sultans</td>
+            <td>10</td>
+            <td>9</td>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+            <td>18</td>
+            <td>1.25</td>
+        </tr>
+        <tr>
+            <td>Lahore Qalandars</td>
+            <td>10</td>
+            <td>6</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>12</td>
+            <td>0.76</td>
+        </tr>
+        <tr>
+            <td>Peshawar Zalmi</td>
+            <td>10</td>
+            <td>6</td>
+            <td>4</td>
+            <td>0</td>
+            <td>0</td>
+            <td>12</td>
+            <td>-0.34</td>
+        </tr>
+        <tr>
+            <td>Islamabad United</td>
+            <td>10</td>
+            <td>4</td>
+            <td>6</td>
+            <td>0</td>
+            <td>0</td>
+            <td>8</td>
+            <td>-0.06</td>
+        </tr>
+        <tr>
+            <td>Quetta Gladiators</td>
+            <td>10</td>
+            <td>4</td>
+            <td>6</td>
+            <td>0</td>
+            <td>0</td>
+            <td>8</td>
+            <td>-0.7</td>
+        </tr>
+        <tr>
+            <td>Karachi Kings</td>
+            <td>10</td>
+            <td>1</td>
+            <td>9</td>
+            <td>0</td>
+            <td>0</td>
+            <td>2</td>
+            <td>-0.89</td>
+        </tr>
+    </table>
+
+    <h2 align="center">HBL PSL Season 7 Sponsors</h2>
+    <img src="PSL 7 Sponsors.png" align="center">
+    <footer>
+        <P style="font-family:verdana" style="font-size: medium;" style="color: white">
+            <b><u>Website Designed By:</u></b>Abdullah Jawed<br>
+            <b><u>Using:</u></b>HTML 5<br>
+            <b><u>Powered By:</u></b>10 Marks in Board/Preliums Examination.<br>
+            <b><u>Contact:</u></b><br>
+            <a href="mail to:csabdullah2005@gmail.com">csabdullah2005@gmail.com</a><br>
+            <a href="mail to: technicaljawan2005@gmail.com">tehnicaljawan2005@gmail.com</a>
+        </P>
+    </footer>
+</body>
+</html>
